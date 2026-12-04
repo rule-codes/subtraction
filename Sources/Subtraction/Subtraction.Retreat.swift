@@ -28,3 +28,6 @@ extension Subtraction.Retreat {
         Subtraction.saturating(value, count)
     }
 }
+
+@available(*, deprecated, renamed: "Subtraction.Retreat")
+public typealias Retreat = Subtraction.Retreat
