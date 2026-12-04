@@ -1,8 +1,8 @@
-public import Subtraction
+extension Subtraction {
+    public enum Retreat {}
+}
 
-public enum Retreat {}
-
-extension Retreat {
+extension Subtraction.Retreat {
 
     @inlinable
     public static func reporting<Value: FixedWidthInteger>(

@@ -1,8 +1,8 @@
-public import Subtraction
+extension Subtraction {
+    public enum Predecessor {}
+}
 
-public enum Predecessor {}
-
-extension Predecessor {
+extension Subtraction.Predecessor {
 
     @inlinable
     public static func reporting<Value: FixedWidthInteger>(
