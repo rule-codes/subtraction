@@ -23,6 +23,3 @@ extension Subtraction.Predecessor {
         Subtraction.saturating(value, 1)
     }
 }
-
-@available(*, deprecated, renamed: "Subtraction.Predecessor")
-public typealias Predecessor = Subtraction.Predecessor
