@@ -1,6 +1,6 @@
 # subtraction
 
-Use this package when you need the difference of two integers and must choose what happens if it doesn't fit: the wrapped value with an overflow flag, a thrown error, or a value clamped to the type's bounds. It also subtracts sign-magnitude pairs (an unsigned magnitude with a `Polarity`). Start from `Subtraction`; use `Subtraction.Signed` for sign-magnitude operands, `Subtraction.Predecessor` to step to the previous value and `Subtraction.Retreat` to move a value backward by a count. For the sum of two values, use the sibling package swift-addition instead.
+Use this package when you need the difference of two integers and must choose what happens if it doesn't fit: the wrapped value with an overflow flag, a thrown error, or a value clamped to the type's bounds. It also subtracts sign-magnitude pairs (an unsigned magnitude with a `Polarity`). Start from `Subtraction`; use `Subtraction.Signed` for sign-magnitude operands, `Subtraction.Predecessor` to step to the previous value and `Subtraction.Retreat` to move a value backward by a count. For the sum of two values, use the sibling package addition instead.
 
 ## Laws
 
