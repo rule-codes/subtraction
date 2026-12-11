@@ -1,5 +1,5 @@
 extension Subtraction {
-    public enum Predecessor {}
+    @frozen public enum Predecessor {}
 }
 
 extension Subtraction.Predecessor {

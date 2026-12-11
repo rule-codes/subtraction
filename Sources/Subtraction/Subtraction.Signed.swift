@@ -2,5 +2,5 @@ import Addition
 import Polarity
 
 extension Subtraction {
-    public enum Signed {}
+    @frozen public enum Signed {}
 }

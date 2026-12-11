@@ -1,5 +1,5 @@
 extension Subtraction {
-    public enum Retreat {}
+    @frozen public enum Retreat {}
 }
 
 extension Subtraction.Retreat {
