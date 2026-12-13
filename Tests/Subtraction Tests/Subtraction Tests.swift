@@ -24,7 +24,7 @@ private func verify<Value: FixedWidthInteger>(_ type: Value.Type) {
             #expect(reported.overflow == overflows)
             #expect(reported.value == Value(truncatingIfNeeded: oracle))
             #expect(Subtraction.saturating(lhs, rhs) == Value(saturated))
-            do {
+            do throws(Subtraction.Error) {
                 let result = try Subtraction.exact(lhs, rhs)
                 #expect(!overflows)
                 #expect(Int16(result) == oracle)
@@ -51,7 +51,7 @@ func `signed magnitude subtraction agrees with a wider signed oracle`() {
             )
             #expect(result.polarity == sign)
             #expect(result.magnitude == UInt8(min(255, oracle.magnitude)))
-            do {
+            do throws(Subtraction.Error) {
                 let exact = try Subtraction.Signed.exact(
                     lhsMagnitude: UInt8(lhs.magnitude),
                     lhsPolarity: lhs < 0 ? .negative : .positive,
