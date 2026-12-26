@@ -1,7 +1,7 @@
 public import Addition
 public import Polarity
 
-@frozen public enum Subtraction {}
+public enum Subtraction {}
 
 extension Subtraction {
 
